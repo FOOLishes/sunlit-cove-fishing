@@ -14,3 +14,5 @@ Built with an AI coding agent for the make.fun fishing game bounty.
 ![reward](https://make.fun/badge/best-fishing-game-20261213-1200/FOOLishes/sunlit-cove-fishing/reward.svg)
 
 Entered in the make.fun bounty: https://make.fun/bounty/best-fishing-game-20261213-1200
+
+[make.fun bounty page](https://make.fun/bounty/best-fishing-game-20261213-1200)
