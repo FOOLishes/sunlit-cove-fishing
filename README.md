@@ -8,3 +8,9 @@ A polished single-file browser fishing game. Open `index.html` and play — no b
 - English/中文 language toggle, touch-friendly controls, local high scores and catch records with length/weight cards.
 
 Built with an AI coding agent for the make.fun fishing game bounty.
+
+![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
+![rank](https://make.fun/badge/best-fishing-game-20261213-1200/FOOLishes/sunlit-cove-fishing/rank.svg)
+![reward](https://make.fun/badge/best-fishing-game-20261213-1200/FOOLishes/sunlit-cove-fishing/reward.svg)
+
+Entered in the make.fun bounty: https://make.fun/bounty/best-fishing-game-20261213-1200
